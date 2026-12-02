@@ -271,6 +271,9 @@ input,select,textarea{border:1px solid #b9cdbb}
 .daily-shop-status{min-height:22px;color:#b7d9c1}
 @media(max-width:520px){.daily-shop-card{padding:15px}}
 
+
+/* Owner command center upgrade */
+.owner-command-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px;margin:14px 0}.owner-command-stat{padding:15px;border:1px solid #28613c;border-radius:14px;background:linear-gradient(145deg,#13291a,#09120c)}.owner-command-stat strong{display:block;font-size:24px;color:#8dffb5;margin-top:5px}.owner-quicklinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.owner-note{border:1px solid #28583a;background:#0c1a11;border-radius:11px;padding:11px}.owner-note.warning{border-color:#a87931;background:#241b0d}.owner-note small{display:block;color:#a9cbb4;margin-top:5px}
 </style>
 <style>
 .trade-hero{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:26px 30px;margin:10px 0 18px;border:1px solid #318b55;border-radius:22px;background:radial-gradient(circle at 85% 20%,#22683b,#102a1a 55%,#09140d);box-shadow:0 12px 32px #0006}.trade-hero h1{margin:5px 0 8px;font-size:clamp(26px,4vw,38px)}.trade-hero p{max-width:650px;margin:0;color:#c8e8d1}.trade-hero-icon{font-size:64px;filter:drop-shadow(0 6px 15px #39ff8855)}.trade-kicker{margin:0 0 5px!important;color:#8dffb5!important;font-size:10px!important;font-weight:1000;letter-spacing:2px}.trade-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}.trade-step{display:flex;align-items:center;gap:10px;padding:11px 14px;border:1px solid #28583a;border-radius:13px;background:#101a13;color:#dfffe8}.trade-step span{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#39e77d;color:#04130a;font-weight:1000}.trade-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:16px;align-items:start}.trade-panel{padding:20px;text-align:left}.trade-panel-title{display:flex;align-items:center;gap:12px}.trade-panel-title h2{margin:0;font-size:20px}.trade-big-icon{font-size:34px}.trade-search-row{display:flex;gap:8px;align-items:center}.trade-search-row input{min-width:0;margin:0}.trade-search-row button{white-space:nowrap}.trade-player-results{display:grid;gap:7px;margin:12px 0}.trade-player-result{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid #28583a;border-radius:12px;background:#0a160e}.trade-player-result button{margin:0;padding:9px 14px}.trade-selected-player{margin-top:12px;padding:12px;border-radius:12px;background:#123a22;color:#a8ffc4;font-weight:800}.trade-subhead{margin:16px 0 8px;color:#a9ffc2;font-weight:900}.trade-choice-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;max-height:310px;overflow:auto;padding:2px}.trade-item-option{display:flex;align-items:center;gap:9px;min-width:0;padding:10px;border:1px solid #28583a;border-radius:12px;background:#0a160e;cursor:pointer}.trade-item-option:has(input:checked){border-color:#39ff88;background:#143d25;box-shadow:0 0 0 2px #39ff8822}.trade-item-option input[type=checkbox]{width:18px;height:18px;flex:0 0 auto;margin:0;accent-color:#39e77d}.trade-item-emoji{font-size:27px}.trade-item-info{flex:1;min-width:0}.trade-item-info b{display:block;font-size:13px;overflow-wrap:anywhere}.trade-item-info small{display:block;color:#a9cbb4;font-size:11px}.trade-item-option input[type=number]{width:58px;flex:0 0 58px;margin:0;padding:7px;text-align:center;font-size:12px}.trade-send-row{margin-top:16px;padding-top:12px;border-top:1px solid #28583a}.trade-send-row p{margin:0 0 8px}.trade-send-button{width:100%;padding:15px;font-size:16px}.trade-history-panel{margin-top:18px;padding:20px;text-align:left}.trade-history-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}.trade-history-heading h2{margin:0}.trade-history-card{margin:10px 0;padding:14px;border:1px solid #28583a;border-radius:14px;background:#0a160e}.trade-status{display:inline-block;margin-left:6px;padding:4px 8px;border-radius:20px;background:#1b3826;color:#a8ffc4;font-size:11px;font-weight:900;text-transform:capitalize}.trade-history-card p{color:#c5e4ce;margin:8px 0}.trade-history-actions{display:flex;gap:7px;flex-wrap:wrap}.trade-history-actions button{margin:0;padding:9px 13px}@media(max-width:850px){.trade-layout{grid-template-columns:1fr}}@media(max-width:520px){.trade-hero{padding:20px}.trade-hero-icon{font-size:42px}.trade-steps{grid-template-columns:1fr}.trade-search-row{align-items:stretch;flex-direction:column}.trade-search-row button{width:100%}.trade-history-heading{align-items:flex-start;flex-direction:column}}
@@ -372,6 +375,7 @@ input,select,textarea{border:1px solid #b9cdbb}
 <h1>👑 Owner Dashboard</h1><p class="small">Private owner controls. Player changes are saved directly to Supabase.</p>
 <div class="owner-actions"><button onclick="loadOwnerDashboard()">↻ Refresh dashboard</button><button onclick="ownerUnlockAll()">✨ Unlock every collectible for me</button><button onclick="ownerRestoreTokens()">🪙 Restore my 1,000,000,000,000,000 tokens</button></div>
 <p id="ownerStatus" class="small" role="status" aria-live="polite"></p>
+<div class="card owner-section" id="ownerCommandCenter"><h2>🧭 Owner Command Center</h2><p class="small">Your live Linket overview and shortcuts to the tools you use most.</p><div class="owner-command-grid"><div class="owner-command-stat">👥 Players<strong id="ownerCommandPlayers">—</strong></div><div class="owner-command-stat">🪙 Tokens in circulation<strong id="ownerCommandTokens">—</strong></div><div class="owner-command-stat">🎒 Collectibles owned<strong id="ownerCommandCollectibles">—</strong></div><div class="owner-command-stat">🚫 Banned accounts<strong id="ownerCommandBanned">—</strong></div></div><div class="owner-quicklinks"><button class="secondary" onclick="ownerJumpTo('ownerPlayerManagement')">👥 Manage players</button><button class="secondary" onclick="ownerJumpTo('ownerEconomyControl')">💰 Economy controls</button><button class="secondary" onclick="ownerJumpTo('ownerSportsPackOverview')">🎲 Pack odds</button><button class="secondary" onclick="ownerJumpTo('ownerEventsList')">🎉 Live events</button></div><p id="ownerCommandUpdated" class="small">Refresh the dashboard for a current snapshot.</p></div>
 <div class="card owner-section"><h2>📊 Game overview</h2><div class="grid owner-stats"><div class="card"><div class="emoji">📈</div><h3 id="ownerAverageTokens">—</h3><p>Average tokens per player</p></div><div class="card"><div class="emoji">🏆</div><h3 id="ownerTopPlayer">—</h3><p>Top token holder</p></div><div class="card"><div class="emoji">🎒</div><h3 id="ownerAverageCollectibles">—</h3><p>Average collectibles per player</p></div><div class="card"><div class="emoji">🚫</div><h3 id="ownerBannedCount">—</h3><p>Banned accounts</p></div></div><p class="small">Calculated from live player records.</p><div class="grid owner-stats"><div class="card"><div class="emoji">🪙</div><h3 id="ownerZeroTokenPlayers">—</h3><p>Players with zero tokens</p></div><div class="card"><div class="emoji">🎒</div><h3 id="ownerPlayersWithCollectibles">—</h3><p>Players with collectibles</p></div></div></div>
 <div class="grid owner-tools-grid">
 <div class="card owner-section"><h2>🎯 Mission Control</h2><p class="small">A command center for your quests, achievements, and live events.</p><div class="grid owner-stats"><div class="card"><h3 id="ownerMissionQuests">—</h3><p>Enabled quests</p></div><div class="card"><h3 id="ownerMissionAchievements">—</h3><p>Enabled achievements</p></div><div class="card"><h3 id="ownerMissionEvents">—</h3><p>Live events</p></div></div><div id="ownerMissionFeed" class="activity-list">Loading missions…</div><div class="owner-actions"><button class="secondary" onclick="ownerJumpTo('ownerQuestList')">Manage quests</button><button class="secondary" onclick="ownerJumpTo('ownerAchievementList')">Manage achievements</button><button class="secondary" onclick="ownerJumpTo('ownerEventsList')">Manage events</button></div></div>
@@ -379,7 +383,7 @@ input,select,textarea{border:1px solid #b9cdbb}
 <div class="card owner-section"><h2>👑 Hall of Fame</h2><p class="small">Top players ranked by current token balance and collectible count.</p><div class="grid owner-stats"><div class="card"><h3 id="ownerHallTokenLeader">—</h3><p>Token champion</p></div><div class="card"><h3 id="ownerHallCollectorLeader">—</h3><p>Collection champion</p></div></div><div id="ownerHallTokenList" class="activity-list"></div><h3>🎒 Top collectors</h3><div id="ownerHallCollectorList" class="activity-list"></div></div>
 </div>
 <div class="grid owner-tools-grid">
-<div class="card owner-section"><h2>💰 Live Economy Monitor</h2><p class="small">Live estimates calculated from current player balances.</p><div class="grid owner-stats"><div class="card"><h3 id="ownerEconomyCirculation">—</h3><p>Tokens in circulation</p></div><div class="card"><h3 id="ownerEconomyRichest">—</h3><p>Richest player balance</p></div><div class="card"><h3 id="ownerEconomyMedian">—</h3><p>Median player balance</p></div></div><p id="ownerEconomyUpdated" class="small">Refresh the dashboard for the latest snapshot.</p></div>
+<div class="card owner-section" id="ownerEconomyControl"><h2>💰 Economy Control Center</h2><p class="small">A central shortcut panel for the live economy and existing controls.</p><div class="owner-command-grid"><div class="owner-command-stat">🪙 Total circulation<strong id="ownerControlCirculation">—</strong></div><div class="owner-command-stat">🏦 Richest balance<strong id="ownerControlRichest">—</strong></div><div class="owner-command-stat">📊 Median balance<strong id="ownerControlMedian">—</strong></div></div><div class="owner-quicklinks"><button class="secondary" onclick="ownerJumpTo('ownerTarget')">＋ / − Adjust player tokens</button><button class="secondary" onclick="ownerJumpTo('ownerSportsPackOverview')">🎲 Edit pack odds</button><button class="secondary" onclick="ownerJumpTo('ownerDailyBase')">🎁 Daily reward settings</button><button class="secondary" onclick="ownerJumpTo('ownerCollectibleCatalog')">✨ Collectible catalog</button></div><p class="small">These shortcuts use your existing Supabase-backed controls. They do not display inactive economy settings as if they were already applied.</p></div><div class="card owner-section"><h2>💰 Live Economy Monitor</h2><p class="small">Live estimates calculated from current player balances.</p><div class="grid owner-stats"><div class="card"><h3 id="ownerEconomyCirculation">—</h3><p>Tokens in circulation</p></div><div class="card"><h3 id="ownerEconomyRichest">—</h3><p>Richest player balance</p></div><div class="card"><h3 id="ownerEconomyMedian">—</h3><p>Median player balance</p></div></div><p id="ownerEconomyUpdated" class="small">Refresh the dashboard for the latest snapshot.</p></div>
 <div class="card owner-section"><h2>🛡️ Security Center</h2><p class="small">Highlights sensitive actions found in the recent activity log. This is an activity review, not a live login-failure or anti-cheat detector.</p><div class="grid owner-stats"><div class="card"><h3 id="ownerSecurityFlagCount">—</h3><p>Flagged recent actions</p></div><div class="card"><h3 id="ownerSecurityReviewed">—</h3><p>Actions reviewed</p></div></div><div id="ownerSecurityFeed" class="activity-list">Refresh the dashboard to review recent activity.</div></div>
 </div>
 <div class="grid owner-stats">
@@ -388,7 +392,7 @@ input,select,textarea{border:1px solid #b9cdbb}
 <div class="card"><div class="emoji">✨</div><h2 id="ownerCollectibleTotal">—</h2><p>Collectibles owned</p></div>
 <div class="card"><div class="emoji">👑</div><h2 id="ownerName">—</h2><p>Signed-in owner</p></div>
 </div>
-<div class="card owner-section"><h2>👥 Player management</h2><p class="small">Review player accounts and select one to manage.</p>
+<div class="card owner-section" id="ownerPlayerManagement"><h2>👥 Player management</h2><p class="small">Review player accounts and select one to manage.</p>
 <label for="ownerPlayerSearch">🔎 Search players</label><input id="ownerPlayerSearch" type="search" placeholder="Search by username or account status" oninput="renderOwnerPlayerRows()"><div class="owner-actions" id="ownerPlayerFilters"><button type="button" data-player-filter="all" class="secondary" >All players</button><button type="button" data-player-filter="active" class="secondary">Active</button><button type="button" data-player-filter="banned" class="secondary">Banned</button></div><div id="ownerPlayersTableWrap" class="table-wrap"><table class="owner-table"><thead><tr><th>Username</th><th>Tokens</th><th>Collectibles</th><th>Account</th><th></th></tr></thead><tbody id="ownerPlayersBody"><tr><td colspan="5">Loading players…</td></tr></tbody></table></div><div id="ownerActivePlayersGrid" class="grid hidden" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:14px"></div><p id="ownerSelectedPlayer" class="small" role="status" aria-live="polite">Choose Manage beside a player to jump to their controls.</p></div>
 <div class="grid owner-tools-grid">
 <div class="card owner-section"><h2>🪙 Adjust player tokens</h2><label for="ownerTarget">Player</label><select id="ownerTarget" class="owner-select"></select>
@@ -407,7 +411,7 @@ input,select,textarea{border:1px solid #b9cdbb}
 <textarea id="ownerRemoveCollectibleReason" maxlength="300" rows="3" style="width:100%;border-radius:10px;padding:12px" placeholder="Explain why this collectible is being removed…"></textarea>
 <button class="secondary" style="background:#b94747" onclick="ownerRemoveCollectible()">－ Remove collectible</button></div>
 </div>
-<div class="card owner-section"><h2>🛠️ Admin controls</h2>
+<div class="card owner-section" id="ownerPlayerNotes"><h2>📝 Player Notes &amp; Warning History</h2><p class="small">Choose a player in Player Management first. Notes and warnings are private to the owner and stored in Supabase.</p><p id="ownerNotesTarget" class="small">No player selected.</p><label for="ownerPlayerNoteText">Admin note or warning</label><textarea id="ownerPlayerNoteText" maxlength="500" rows="3" style="width:100%;border-radius:10px;padding:12px" placeholder="Record a useful moderation note or warning..."></textarea><div class="owner-actions"><button onclick="ownerAddPlayerNote('admin_note')">📝 Save admin note</button><button class="secondary" onclick="ownerAddPlayerNote('warning')">⚠️ Record warning</button></div><div id="ownerPlayerNotesList" class="activity-list">Select a player to load their notes.</div></div><div class="card owner-section"><h2>🛠️ Admin controls</h2>
 <label for="adminNewUsername">Change selected player's username</label><input id="adminNewUsername" maxlength="24" placeholder="New username">
 <button onclick="adminRenamePlayer()">Save username</button>
 <div class="owner-actions"><button class="secondary" onclick="adminSetBan(true)">🚫 Ban selected player</button><button class="secondary" onclick="adminSetBan(false)">✅ Unban selected player</button><button style="background:#ff7676" onclick="adminDeletePlayer()">🗑️ Delete selected account</button></div>
@@ -1346,6 +1350,11 @@ function updateOwnerHallOfFame(players){
  const render=(id,rows,metric,label)=>{const box=document.getElementById(id);if(!box)return;const top=rows.filter(p=>Number(p[metric]||0)>0).slice(0,5);box.innerHTML=top.length?top.map((p,i)=>'<div class="activity-item"><strong>#'+(i+1)+' '+ownerEscape(p.username||"Player")+'</strong><small>'+Number(p[metric]||0).toLocaleString()+' '+label+'</small></div>').join(""):'<div class="activity-item">No rankings to show yet.</div>';};
  render("ownerHallTokenList",byTokens,"tokens","tokens");render("ownerHallCollectorList",byCollectibles,"collectible_count","collectibles");
 }
+function updateOwnerCommandCenter(players){
+ const total=players.reduce((sum,p)=>sum+Number(p.tokens||0),0),collectibles=players.reduce((sum,p)=>sum+Number(p.collectible_count||0),0),banned=players.filter(p=>p.is_banned).length;
+ const set=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=value;};
+ set("ownerCommandPlayers",players.length.toLocaleString());set("ownerCommandTokens",total.toLocaleString());set("ownerCommandCollectibles",collectibles.toLocaleString());set("ownerCommandBanned",banned.toLocaleString());set("ownerCommandUpdated","Snapshot refreshed "+new Date().toLocaleTimeString());
+}
 function updateOwnerEconomy(players){
  const balances=players.map(p=>Number(p.tokens||0)).sort((a,b)=>a-b);
  const total=balances.reduce((sum,n)=>sum+n,0),middle=Math.floor(balances.length/2);
@@ -1355,6 +1364,7 @@ function updateOwnerEconomy(players){
  set("ownerEconomyRichest",(balances[balances.length-1]||0).toLocaleString());
  set("ownerEconomyMedian",Math.round(median).toLocaleString());
  set("ownerEconomyUpdated","Updated "+new Date().toLocaleTimeString());
+ set("ownerControlCirculation",total.toLocaleString());set("ownerControlRichest",(balances[balances.length-1]||0).toLocaleString());set("ownerControlMedian",Math.round(median).toLocaleString());
 }
 function updateOwnerSecurity(entries){
  const terms=["ban","delete","remove","adjust","grant","rename","unlock","password","failed","suspicious"];
@@ -1381,7 +1391,7 @@ async function loadOwnerDashboard(){
   const activityResult=await supabaseClient.rpc("linket_owner_recent_activity",{p_limit:30});
   if(activityResult.error)throw new Error("Recent activity: "+activityResult.error.message);
   ownerPlayers=playersResult.data||[];
-  updateOwnerEconomy(ownerPlayers);
+  updateOwnerEconomy(ownerPlayers);updateOwnerCommandCenter(ownerPlayers);
   const tokenTotal=ownerPlayers.reduce((sum,p)=>sum+Number(p.tokens||0),0);
   const collectibleTotal=ownerPlayers.reduce((sum,p)=>sum+Number(p.collectible_count||0),0);
   document.getElementById("ownerPlayerCount").textContent=ownerPlayers.length.toLocaleString();
@@ -1476,6 +1486,32 @@ async function adminDeletePlayer(){
  try{const {error}=await supabaseClient.rpc("linket_owner_delete_player",{p_user_id:id});if(error)throw error;ownerMessage(p.username+"'s account and linked game data were deleted.");await loadOwnerDashboard();}
  catch(e){ownerMessage("Could not delete account: "+e.message);}
 }
+async function ownerLoadPlayerNotes(userId,username){
+ if(!player||!player.owner||!userId)return;
+ const target=document.getElementById("ownerNotesTarget"),box=document.getElementById("ownerPlayerNotesList");
+ if(target)target.textContent="Notes for "+username;
+ if(box)box.textContent="Loading private notes…";
+ try{
+  const {data,error}=await supabaseClient.rpc("linket_owner_list_player_notes",{p_user_id:userId});
+  if(error)throw error;
+  const rows=data||[];
+  if(box)box.innerHTML=rows.length?rows.map(n=>'<div class="owner-note '+(n.note_type==="warning"?"warning":"")+'"><strong>'+(n.note_type==="warning"?"⚠️ Warning":"📝 Admin note")+'</strong><div>'+ownerEscape(n.content)+'</div><small>'+ownerEscape(n.created_by_username||"Owner")+' · '+new Date(n.created_at).toLocaleString()+'</small></div>').join(""):'<div class="activity-item">No notes or warnings recorded for this player.</div>';
+ }catch(e){if(box)box.textContent="Could not load notes: "+(e.message||e);}
+}
+async function ownerAddPlayerNote(noteType){
+ if(!player||!player.owner)return;
+ const userId=document.getElementById("ownerTarget").value;
+ const selected=ownerPlayers.find(p=>String(p.player_id)===String(userId));
+ const input=document.getElementById("ownerPlayerNoteText"),content=(input?.value||"").trim();
+ if(!selected){ownerMessage("Select a player before adding a note.");return;}
+ if(!content){ownerMessage("Enter a note or warning first.");input?.focus();return;}
+ try{
+  const {error}=await supabaseClient.rpc("linket_owner_add_player_note",{p_user_id:userId,p_note_type:noteType,p_content:content});
+  if(error)throw error;
+  input.value="";await ownerLoadPlayerNotes(userId,selected.username);
+  ownerMessage(noteType==="warning"?"Warning recorded for "+selected.username+".":"Admin note saved for "+selected.username+".");
+ }catch(e){ownerMessage("Could not save player note: "+(e.message||e));}
+}
 async function adminPublishAnnouncement(){
  const title=document.getElementById("adminAnnouncementTitle").value.trim(),message=document.getElementById("adminAnnouncementMessage").value.trim();
  if(!title||!message){ownerMessage("Enter an announcement title and message.");return;}
@@ -1525,6 +1561,7 @@ function selectOwnerPlayer(id){
   const notice=document.getElementById("ownerSelectedPlayer");
   if(notice)notice.textContent="✅ Selected "+selected.username+". Their account is now chosen in the token and collectible controls below.";
   ownerMessage("Managing "+selected.username+". Choose an action in the controls below.");
+  ownerLoadPlayerNotes(id,selected.username);
   const controls=document.querySelector(".owner-tools-grid");
   if(controls)controls.scrollIntoView({behavior:"smooth",block:"center"});
   const target=document.getElementById("ownerTarget");
