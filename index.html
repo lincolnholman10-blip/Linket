@@ -257,6 +257,20 @@ input,select,textarea{border:1px solid #b9cdbb}
 @keyframes winterRevealDrift{0%{transform:translateY(14px) rotate(-8deg);opacity:0}45%{opacity:1}100%{transform:translateY(-18px) rotate(8deg);opacity:0}}
 .pack-reveal.christmas-opening .pack-reveal-box{border-color:#9deaff;box-shadow:0 0 38px #8bdcff55,0 20px 80px #000b}
 .pack-reveal.christmas-opening .pack-reveal-box:before{content:"❄️  ✨  ❄️  ✨  ❄️";display:block;color:#dff9ff;font-size:22px;letter-spacing:8px;animation:winterRevealDrift 1.5s ease-in-out infinite}
+
+/* Rotating daily shop */
+.daily-shop-intro{margin:14px 0 20px;padding:18px;border:1px solid #28613c;border-radius:16px;background:linear-gradient(120deg,#153d25,#09140d)}
+.daily-shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.daily-shop-card{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:20px;background:linear-gradient(155deg,#14291b,#09110c);border:1px solid #2c7044;border-radius:18px;text-align:center;box-shadow:0 10px 25px #0005}
+.daily-shop-card .linket-mascot-art{margin:4px auto}
+.daily-shop-price{font-size:23px;font-weight:900;color:#8dffb5}
+.daily-shop-card .rarity{margin:2px}
+.daily-shop-card button{width:100%;margin-top:auto}
+.daily-shop-card button:disabled{background:#263b2d;color:#a9cbb4;box-shadow:none}
+.daily-shop-balance{display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border-radius:12px;background:#07150c;border:1px solid #28613c;color:#8dffb5;font-weight:900}
+.daily-shop-status{min-height:22px;color:#b7d9c1}
+@media(max-width:520px){.daily-shop-card{padding:15px}}
+
 </style>
 <style>
 .trade-hero{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:26px 30px;margin:10px 0 18px;border:1px solid #318b55;border-radius:22px;background:radial-gradient(circle at 85% 20%,#22683b,#102a1a 55%,#09140d);box-shadow:0 12px 32px #0006}.trade-hero h1{margin:5px 0 8px;font-size:clamp(26px,4vw,38px)}.trade-hero p{max-width:650px;margin:0;color:#c8e8d1}.trade-hero-icon{font-size:64px;filter:drop-shadow(0 6px 15px #39ff8855)}.trade-kicker{margin:0 0 5px!important;color:#8dffb5!important;font-size:10px!important;font-weight:1000;letter-spacing:2px}.trade-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}.trade-step{display:flex;align-items:center;gap:10px;padding:11px 14px;border:1px solid #28583a;border-radius:13px;background:#101a13;color:#dfffe8}.trade-step span{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#39e77d;color:#04130a;font-weight:1000}.trade-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:16px;align-items:start}.trade-panel{padding:20px;text-align:left}.trade-panel-title{display:flex;align-items:center;gap:12px}.trade-panel-title h2{margin:0;font-size:20px}.trade-big-icon{font-size:34px}.trade-search-row{display:flex;gap:8px;align-items:center}.trade-search-row input{min-width:0;margin:0}.trade-search-row button{white-space:nowrap}.trade-player-results{display:grid;gap:7px;margin:12px 0}.trade-player-result{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid #28583a;border-radius:12px;background:#0a160e}.trade-player-result button{margin:0;padding:9px 14px}.trade-selected-player{margin-top:12px;padding:12px;border-radius:12px;background:#123a22;color:#a8ffc4;font-weight:800}.trade-subhead{margin:16px 0 8px;color:#a9ffc2;font-weight:900}.trade-choice-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;max-height:310px;overflow:auto;padding:2px}.trade-item-option{display:flex;align-items:center;gap:9px;min-width:0;padding:10px;border:1px solid #28583a;border-radius:12px;background:#0a160e;cursor:pointer}.trade-item-option:has(input:checked){border-color:#39ff88;background:#143d25;box-shadow:0 0 0 2px #39ff8822}.trade-item-option input[type=checkbox]{width:18px;height:18px;flex:0 0 auto;margin:0;accent-color:#39e77d}.trade-item-emoji{font-size:27px}.trade-item-info{flex:1;min-width:0}.trade-item-info b{display:block;font-size:13px;overflow-wrap:anywhere}.trade-item-info small{display:block;color:#a9cbb4;font-size:11px}.trade-item-option input[type=number]{width:58px;flex:0 0 58px;margin:0;padding:7px;text-align:center;font-size:12px}.trade-send-row{margin-top:16px;padding-top:12px;border-top:1px solid #28583a}.trade-send-row p{margin:0 0 8px}.trade-send-button{width:100%;padding:15px;font-size:16px}.trade-history-panel{margin-top:18px;padding:20px;text-align:left}.trade-history-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}.trade-history-heading h2{margin:0}.trade-history-card{margin:10px 0;padding:14px;border:1px solid #28583a;border-radius:14px;background:#0a160e}.trade-status{display:inline-block;margin-left:6px;padding:4px 8px;border-radius:20px;background:#1b3826;color:#a8ffc4;font-size:11px;font-weight:900;text-transform:capitalize}.trade-history-card p{color:#c5e4ce;margin:8px 0}.trade-history-actions{display:flex;gap:7px;flex-wrap:wrap}.trade-history-actions button{margin:0;padding:9px 13px}@media(max-width:850px){.trade-layout{grid-template-columns:1fr}}@media(max-width:520px){.trade-hero{padding:20px}.trade-hero-icon{font-size:42px}.trade-steps{grid-template-columns:1fr}.trade-search-row{align-items:stretch;flex-direction:column}.trade-search-row button{width:100%}.trade-history-heading{align-items:flex-start;flex-direction:column}}
@@ -311,12 +325,22 @@ input,select,textarea{border:1px solid #b9cdbb}
 <section class="hero"><h2>YOUR GAME • YOUR COLLECTION</h2><h1>Play big.<br>Collect everything.</h1><p>Answer questions, open awesome packs, and build your ultimate collection!</p><button onclick="tab('modes')">▶ Play Linket</button><div class="christmas-launch"><h2>🎄 LINKET WINTERFEST</h2><p>Play the limited-time Snowflake Scramble and earn bonus tokens!</p><button onclick="openChristmasEvent()">🎅 Enter Christmas Event</button><span class="small"> Nov 17, 2026 – Jan 5, 2027</span></div><div id="announcementBoard" class="card hidden" style="margin-top:18px;text-align:left"><h2>📣 Linket News</h2><div id="announcementList"></div></div></section>
 <nav class="tabs" aria-label="Main menu">
 <div class="sidebar-brand">✨ Link<span>et</span></div>
-<div class="sidebar-label">MENU</div><button id="ownerTab" class="hidden" onclick="tab('ownerDashboard',this)">👑 <span>Owner Dashboard</span></button><button onclick="tab('rewards',this)">🎁 <span>Daily Rewards</span></button><button onclick="tab('leaderboards',this)">🏆 <span>Leaderboards</span></button>
+<div class="sidebar-label">MENU</div><button id="ownerTab" class="hidden" onclick="tab('ownerDashboard',this)">👑 <span>Owner Dashboard</span></button><button onclick="tab('rewards',this)">🎁 <span>Daily Rewards</span></button><button onclick="tab('dailyShop',this)">🛍️ <span>Daily Shop</span></button><button onclick="tab('leaderboards',this)">🏆 <span>Leaderboards</span></button>
 <button onclick="tab('trading',this)">🤝 <span>Trading</span></button>
 <button class="active" onclick="tab('modes',this)">🎮 <span>Game Modes</span></button><button onclick="tab('news',this)">📣 <span>News</span></button><button onclick="tab('modules',this)">🧩 <span>Modules</span></button><button onclick="tab('packs',this)">🎁 <span>Packs</span></button><button onclick="tab('index',this)">🏅 <span>Collectible Index</span></button><button onclick="tab('locker',this)">📚 <span>Collection</span></button><button onclick="tab('account',this)">👤 <span>My Account</span></button><button onclick="tab('liveGames',this)">🌐 <span>Live Games</span></button>
 </nav>
 <section id="modes" class="panel active"><h1>Game Modes</h1><div class="grid" id="modeGrid"></div></section>
- <section id="rewards" class="panel"><h1>🎁 Daily Rewards & Achievements</h1><div class="card" style="margin:18px 0"><div class="emoji">🎡</div><h2>Daily Lucky Spin</h2><p class="small">Spin once each day for a chance to win tokens or a school collectible!</p><button id="luckySpinButton" onclick="spinLuckyWheel()">🎡 Spin the Wheel</button><p id="luckySpinStatus" class="small" aria-live="polite">Your daily spin is ready!</p></div><div class="reward-hero"><div class="emoji">🎁</div><h2>Come back every day!</h2><div class="reward-streak" id="dailyStreak">0 day streak</div><p id="dailyRewardInfo" class="small">Loading your daily reward…</p><div class="daily-reward-schedule"><h3>🎁 Your 7-Day Reward Track</h3><p class="small">See exactly how many tokens you can earn each day. Rewards follow your current streak.</p><div id="dailyRewardSchedule" class="reward-grid"><div class="card">Loading reward schedule…</div></div></div><button id="claimDailyButton" onclick="claimDailyReward()">🎁 Claim Daily Reward</button><p id="dailyRewardStatus" class="small" aria-live="polite"></p></div><h2>📜 Quests</h2><h2>🎄 Winterfest Collection Bonus</h2><div class="card"><p>Collect all six regular Christmas collectibles to claim a one-time <b>5,000-token bonus</b>.</p><button id="claimChristmasCollectionBonus" onclick="claimChristmasCollectionBonus()">🎁 Claim 5,000 tokens</button><p id="christmasBonusStatus" class="small">Checking your Christmas collection…</p></div><h2>🎉 Live Event Rewards</h2><div id="eventRewardBoard" class="reward-grid">Loading active event rewards…</div><h2>📜 Quests</h2><div id="playerQuestBoard" class="reward-grid"></div><h2>🏅 Achievements</h2><div id="playerAchievementBoard" class="reward-grid"></div></section><section id="leaderboards" class="panel"><h1>🏆 Global Leaderboards</h1><p>See how you rank across Linket.</p><div class="card"><label for="leaderboardCategory">Ranking</label><select id="leaderboardCategory" onchange="loadLeaderboard()"><option value="tokens">🪙 Most Tokens</option><option value="collectibles">🎒 Most Collectibles</option><option value="wins">🏆 Most Game Wins</option><option value="score">⚡ Highest Game Score</option></select><button onclick="loadLeaderboard()">↻ Refresh rankings</button><p id="leaderboardStatus" class="small"></p><div class="table-wrap"><table class="leaderboard-table"><thead><tr><th>Rank</th><th>Player</th><th>Score</th></tr></thead><tbody id="leaderboardRows"></tbody></table></div></div></section><section id="news" class="panel"><div class="news-heading"><div><p class="small">📯 OFFICIAL LINKET UPDATES</p><h1>📣 Linket News</h1><p>Announcements and updates from the Linket owner.</p></div><button class="secondary" onclick="loadAnnouncements()">↻ Refresh News</button></div><div id="newsFeed" class="news-feed"><div class="card">Loading announcements…</div></div></section>
+ <section id="rewards" class="panel"><h1>🎁 Daily Rewards & Achievements</h1><div class="card" style="margin:18px 0"><div class="emoji">🎡</div><h2>Daily Lucky Spin</h2><p class="small">Spin once each day for a chance to win tokens or a school collectible!</p><button id="luckySpinButton" onclick="spinLuckyWheel()">🎡 Spin the Wheel</button><p id="luckySpinStatus" class="small" aria-live="polite">Your daily spin is ready!</p></div><div class="reward-hero"><div class="emoji">🎁</div><h2>Come back every day!</h2><div class="reward-streak" id="dailyStreak">0 day streak</div><p id="dailyRewardInfo" class="small">Loading your daily reward…</p><div class="daily-reward-schedule"><h3>🎁 Your 7-Day Reward Track</h3><p class="small">See exactly how many tokens you can earn each day. Rewards follow your current streak.</p><div id="dailyRewardSchedule" class="reward-grid"><div class="card">Loading reward schedule…</div></div></div><button id="claimDailyButton" onclick="claimDailyReward()">🎁 Claim Daily Reward</button><p id="dailyRewardStatus" class="small" aria-live="polite"></p></div><h2>📜 Quests</h2><h2>🎄 Winterfest Collection Bonus</h2><div class="card"><p>Collect all six regular Christmas collectibles to claim a one-time <b>5,000-token bonus</b>.</p><button id="claimChristmasCollectionBonus" onclick="claimChristmasCollectionBonus()">🎁 Claim 5,000 tokens</button><p id="christmasBonusStatus" class="small">Checking your Christmas collection…</p></div><h2>🎉 Live Event Rewards</h2><div id="eventRewardBoard" class="reward-grid">Loading active event rewards…</div><h2>📜 Quests</h2><div id="playerQuestBoard" class="reward-grid"></div><h2>🏅 Achievements</h2><div id="playerAchievementBoard" class="reward-grid"></div></section><section id="dailyShop" class="panel">
+<h1>🛍️ Rotating Daily Shop</h1>
+<div class="daily-shop-intro">
+  <h2>✨ Three fresh offers every day</h2>
+  <p>Browse three rotating collectibles and buy the ones you want directly into your collection. Each offer can be purchased once per day.</p>
+  <div class="daily-shop-balance">🪙 Your balance: <span id="dailyShopBalance">0</span> tokens</div>
+</div>
+<div id="dailyShopStatus" class="daily-shop-status" role="status" aria-live="polite">Loading today's offers…</div>
+<div id="dailyShopOffers" class="daily-shop-grid"><div class="card">Loading today's offers…</div></div>
+<p class="small">Offers rotate daily. Purchased collectibles are added directly to your collection.</p>
+</section><section id="leaderboards" class="panel"><h1>🏆 Global Leaderboards</h1><p>See how you rank across Linket.</p><div class="card"><label for="leaderboardCategory">Ranking</label><select id="leaderboardCategory" onchange="loadLeaderboard()"><option value="tokens">🪙 Most Tokens</option><option value="collectibles">🎒 Most Collectibles</option><option value="wins">🏆 Most Game Wins</option><option value="score">⚡ Highest Game Score</option></select><button onclick="loadLeaderboard()">↻ Refresh rankings</button><p id="leaderboardStatus" class="small"></p><div class="table-wrap"><table class="leaderboard-table"><thead><tr><th>Rank</th><th>Player</th><th>Score</th></tr></thead><tbody id="leaderboardRows"></tbody></table></div></div></section><section id="news" class="panel"><div class="news-heading"><div><p class="small">📯 OFFICIAL LINKET UPDATES</p><h1>📣 Linket News</h1><p>Announcements and updates from the Linket owner.</p></div><button class="secondary" onclick="loadAnnouncements()">↻ Refresh News</button></div><div id="newsFeed" class="news-feed"><div class="card">Loading announcements…</div></div></section>
 <section id="packs" class="panel"><h1>Open a pack</h1><p>No daily limits or daily purchase cap! Choose how many packs to open each time. Buy again whenever you have enough tokens.</p><div class="grid" id="packGrid"></div></section><section id="index" class="panel"><h1>🏅 Collectible Index</h1><p>Explore every collectible in Linket, organized by rarity.</p><div id="collectibleIndex"></div></section>
 <section id="modules" class="panel">
 <h1>🧩 Community Question Modules</h1><p>Create quizzes, publish them for every player, and play community modules solo or with friends.</p>
@@ -967,10 +991,60 @@ async function loadTrades(){
 async function cancelTrade(id){try{const {error}=await supabaseClient.rpc("linket_trade_cancel",{p_trade_id:id});if(error)throw error;await loadTrades();}catch(e){alert(e.message);}}
 
 async function respondToTrade(id,accept){if(!confirm(accept?"Accept and complete this trade?":"Decline this trade?"))return;try{const {error}=await supabaseClient.rpc("linket_trade_respond",{p_trade_id:id,p_accept:accept});if(error)throw error;await refreshSavedGame();drawCollection();renderTradeOfferChoices();await loadTrades();alert(accept?"Trade completed!":"Trade declined.");}catch(e){alert(e.message);}}
+
+async function loadDailyShop(){
+ if(!session||!player)return;
+ const status=document.getElementById("dailyShopStatus");
+ const box=document.getElementById("dailyShopOffers");
+ const balance=document.getElementById("dailyShopBalance");
+ if(!box||!status)return;
+ if(balance)balance.textContent=Number(player.tokens||0).toLocaleString();
+ status.textContent="🔄 Finding today's featured collectibles…";
+ box.innerHTML='<div class="card">Loading today\'s offers…</div>';
+ try{
+  const {data,error}=await supabaseClient.rpc("linket_daily_shop_offers");
+  if(error)throw error;
+  const offers=data||[];
+  if(!offers.length){box.innerHTML='<div class="collection-empty">No offers are available right now. Please refresh.</div>';status.textContent="";return;}
+  box.innerHTML=offers.map(function(offer){
+   const item=items.find(function(x){return x[0]===offer.collectible_id;});
+   if(!item)return "";
+   const bought=offer.purchased===true;
+   return '<article class="daily-shop-card">'+collectibleArt(item[0],item[1],"daily-shop-art")+
+    '<h2>'+accountSafe(item[0])+'</h2><span class="rarity '+accountSafe(item[2])+'">'+accountSafe(item[2])+'</span>'+
+    '<div class="daily-shop-price">🪙 '+Number(offer.price).toLocaleString()+' tokens</div>'+
+    '<p class="small">'+(bought?"This offer has already been claimed today.":"A featured collectible, available for today only.")+'</p>'+
+    '<button '+(bought?'disabled':'')+' onclick="buyDailyShopItem(&quot;'+accountSafe(offer.collectible_id)+'&quot;)">'+(bought?"✅ Claimed today":"🛍️ Buy collectible")+'</button></article>';
+  }).join("");
+  status.textContent="Today's three offers are ready. New offers arrive tomorrow!";
+ }catch(e){
+  box.innerHTML='<div class="collection-empty">The Daily Shop needs its database setup. See the setup instructions in the Linket GitHub repository.</div>';
+  status.textContent="Could not load the shop: "+(e.message||"Unknown error");
+ }
+}
+async function buyDailyShopItem(collectibleId){
+ const item=items.find(function(x){return x[0]===collectibleId;});
+ if(!item)return;
+ if(!confirm("Buy "+item[0]+" from today's Daily Shop?"))return;
+ const status=document.getElementById("dailyShopStatus");
+ status.textContent="Processing your purchase…";
+ try{
+  const {data,error}=await supabaseClient.rpc("linket_buy_daily_shop_item",{p_collectible_id:collectibleId});
+  if(error)throw error;
+  await refreshSavedGame();
+  drawCollection();
+  status.textContent="🎉 "+item[0]+" has been added to your collection!";
+  await loadDailyShop();
+  status.textContent="🎉 "+item[0]+" has been added to your collection! Your balance is "+Number(player.tokens||0).toLocaleString()+" tokens.";
+ }catch(e){
+  status.textContent="Purchase failed: "+(e.message||"Please try again.");
+ }
+}
+
 function tab(id,btn){
  if(id==="ownerDashboard"&&(!player||!player.owner)){alert("Owner access only.");return;}
  if(id==="ownerDashboard")loadOwnerDashboard();
- if(id==="account")renderAccount();if(id==="rewards")loadRewardsCenter();if(id==="leaderboards")loadLeaderboard();if(id==="news")loadAnnouncements();if(id==="modules")loadModules();if(id==="trading"){renderTradeOfferChoices();loadTrades();}
+ if(id==="account")renderAccount();if(id==="rewards")loadRewardsCenter();if(id==="dailyShop")loadDailyShop();if(id==="leaderboards")loadLeaderboard();if(id==="news")loadAnnouncements();if(id==="modules")loadModules();if(id==="trading"){renderTradeOfferChoices();loadTrades();}
  if(id==="liveGames"){if(activeLiveRoom)refreshLiveRoom();if(liveRoomTimer)clearInterval(liveRoomTimer);liveRoomTimer=setInterval(function(){if(activeLiveRoom&&document.getElementById("liveGames").classList.contains("active"))refreshLiveRoom();},2000);}else if(liveRoomTimer){clearInterval(liveRoomTimer);liveRoomTimer=null;}
  document.querySelectorAll(".panel").forEach(x=>x.classList.remove("active"));
  document.getElementById(id).classList.add("active");
