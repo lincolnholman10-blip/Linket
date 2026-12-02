@@ -296,6 +296,12 @@ input,select,textarea{border:1px solid #b9cdbb}
 @media(prefers-reduced-motion:reduce){.gift-popup,.gift-confetti,.gift-present{animation:none}}
 </style>
 
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#07180f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Linket">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="./icon.svg">
 </head>
 <body>
 <div id="giftNotification" class="gift-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="giftNotificationTitle">
@@ -2489,5 +2495,13 @@ window.factoryPick=function(x){
 })();
 </script>
 
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js", { scope: "./" })
+          .catch(error => console.warn("Linket offline setup:", error));
+      });
+    }
+  </script>
 </body>
 </html>
