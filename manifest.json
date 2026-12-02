@@ -1,0 +1,19 @@
+{
+  "name": "Linket",
+  "short_name": "Linket",
+  "description": "Play, collect, and compete in Linket.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050907",
+  "theme_color": "#07180f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
