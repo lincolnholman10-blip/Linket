@@ -1759,9 +1759,14 @@ const collectibleLooks={
 function collectibleArt(name,fallback,extraClass=""){
  const safeName=accountSafe(name),look=collectibleLooks[name]||["#55b879","#d9ffe5","",name];
  const bg=look[0],glow=look[1],description=look[3];
- const specialArtIndex={"Owner God":47,"Da Bears":30,"Void Emperor":27,"Linket God":14,"Frostfire Phoenix":46};
+ const spriteIndexByName={
+  "Owner God":47,"Da Bears":30,"Void Emperor":27,"Linket God":47,"Frostfire Phoenix":46,
+  "Mason Plumlee":33,"Court Captain":30,"Championship MVP":32,
+  "School Champion":39,"Principal's Trophy":39,"Gingerbread Buddy":40,"Snowflake Sprite":41,
+  "Peppermint Penguin":42,"Frosty Snowman":43,"Reindeer Dasher":44,"Santa Claus":45
+ };
  const itemIndex=items.findIndex(x=>x[0]===name);
- const artIndex=Object.prototype.hasOwnProperty.call(specialArtIndex,name)?specialArtIndex[name]:Math.max(0,itemIndex);
+ const artIndex=Object.prototype.hasOwnProperty.call(spriteIndexByName,name)?spriteIndexByName[name]:Math.max(0,itemIndex);
  const col=artIndex%7,row=Math.floor(artIndex/7);
  const position=(col/6*100).toFixed(3)+"% "+(row/6*100).toFixed(3)+"%";
  return '<div class="collectible-art linket-mascot-art '+extraClass+'" data-mascot="'+safeName+'" role="img" aria-label="'+safeName+': '+accountSafe(description)+'" style="--mascot-bg:'+bg+';--mascot-glow:'+glow+'"><span class="mascot-spark mascot-spark-a">✦</span><span class="mascot-spark mascot-spark-b">✧</span><span class="mascot-illustration" style="background-position:'+position+'"></span><span class="mascot-nameplate">'+safeName+'</span></div>';
