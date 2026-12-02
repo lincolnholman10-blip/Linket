@@ -1018,7 +1018,7 @@ async function loadDailyShop(){
   }).join("");
   status.textContent="Today's three offers are ready. New offers arrive tomorrow!";
  }catch(e){
-  box.innerHTML='<div class="collection-empty">The Daily Shop needs its database setup. See the setup instructions in the Linket GitHub repository.</div>';
+  box.innerHTML='<div class="collection-empty">The Daily Shop database setup is not installed yet. In Supabase SQL Editor, run the file supabase/daily_shop.sql from the Linket GitHub repository.</div>';
   status.textContent="Could not load the shop: "+(e.message||"Unknown error");
  }
 }
