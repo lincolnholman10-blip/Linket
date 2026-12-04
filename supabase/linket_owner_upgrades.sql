@@ -15,6 +15,7 @@ create table if not exists public.linket_ban_appeals (
 );
 
 alter table public.linket_ban_appeals enable row level security;
+grant insert on table public.linket_ban_appeals to authenticated;
 
 drop policy if exists "Players can submit own Linket appeals" on public.linket_ban_appeals;
 create policy "Players can submit own Linket appeals"
